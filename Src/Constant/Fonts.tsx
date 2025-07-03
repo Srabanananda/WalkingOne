@@ -1,0 +1,6 @@
+const fonts = {
+}
+
+export {
+    fonts
+}
