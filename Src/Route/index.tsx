@@ -3,7 +3,8 @@ import { View, Text, Image, StyleSheet } from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import {
-    SplashScreen
+    SplashScreen,
+    LoginScreen
 } from '../Container/Screens';
 import { Routes } from './RouteNames';
 // import { Colors } from '../Constants';
@@ -13,8 +14,8 @@ import { Routes } from './RouteNames';
 const Stack = createNativeStackNavigator()
 export default function App() {
     const [login, setLogin] = React.useState(false);
-    const Auth = () => <Stack.Navigator initialRouteName={Routes.Splash} screenOptions={{ headerShown: false }}>
-        <Stack.Screen name={Routes.Splash} component={SplashScreen} />
+    const Auth = () => <Stack.Navigator initialRouteName={Routes.Login} screenOptions={{ headerShown: false }}>
+        <Stack.Screen name={Routes.Login} component={LoginScreen} />
     </Stack.Navigator>
 
 
